@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="680" viewBox="0 0 1160 680">
+<rect width="100%" height="100%" fill="white"/>
+<text x="92.0" y="44.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" text-anchor="start" fill="#333333">Restricted Approach Comparison</text>
+<line x1="92" y1="540.0" x2="1066" y2="540.0" stroke="#e4e4e4"/>
+<text x="60.0" y="545.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">0</text>
+<text x="1076.0" y="545.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">0</text>
+<line x1="92" y1="429.0" x2="1066" y2="429.0" stroke="#e4e4e4"/>
+<text x="60.0" y="434.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">80.53</text>
+<text x="1076.0" y="434.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">561.09</text>
+<line x1="92" y1="318.0" x2="1066" y2="318.0" stroke="#e4e4e4"/>
+<text x="60.0" y="323.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">161.07</text>
+<text x="1076.0" y="323.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">1122.18</text>
+<line x1="92" y1="207.0" x2="1066" y2="207.0" stroke="#e4e4e4"/>
+<text x="60.0" y="212.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">241.60</text>
+<text x="1076.0" y="212.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">1683.27</text>
+<line x1="92" y1="96.0" x2="1066" y2="96.0" stroke="#e4e4e4"/>
+<text x="60.0" y="101.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">322.14</text>
+<text x="1076.0" y="101.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">2244.36</text>
+<line x1="92" y1="540" x2="1066" y2="540" stroke="#555" stroke-width="2"/>
+<line x1="92" y1="96" x2="92" y2="540" stroke="#555" stroke-width="2"/>
+<line x1="1066" y1="96" x2="1066" y2="540" stroke="#777"/>
+<text x="335.5" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">RA on</text>
+<rect x="309.5" y="163.0" width="52.0" height="377.0" fill="#72B7B2"/>
+<text x="822.5" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">RA off</text>
+<rect x="796.5" y="540.0" width="52.0" height="0.0" fill="#72B7B2"/>
+<polyline points="335,163 822,166" fill="none" stroke="#E45756" stroke-width="4"/>
+<circle cx="335" cy="163" r="6" fill="#E45756" stroke="white" stroke-width="2"/>
+<circle cx="822" cy="166" r="6" fill="#E45756" stroke="white" stroke-width="2"/>
+<rect x="92" y="64" width="18" height="12" fill="#72B7B2"/>
+<text x="116.0" y="75.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#333333">Restricted approach triggers</text>
+<rect x="358" y="64" width="18" height="12" fill="#E45756"/>
+<text x="382.0" y="75.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#333333">Total arrival delay (s)</text>
+<text x="92.0" y="644.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" text-anchor="start" fill="#333333">Trigger count</text>
+<text x="946.0" y="644.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" text-anchor="start" fill="#333333">Total arrival delay (s)</text>
+</svg>

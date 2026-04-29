@@ -1,0 +1,60 @@
+{
+  "schema_version": "RECS-v1",
+  "experiment_id": "E6_paper_timeout_grace_off",
+  "description": "Paper E6 mechanism validation: timeout grace disabled in the same near-timeout dynamic passby boundary scenario.",
+  "random_seed": 20260428,
+  "line": {"profile": "regional", "station_layout": "four_station_three_section", "line_speed_limit_kmh": 120},
+  "timetable": {
+    "file": "experiments/timetables/paper_tt_A_S1_S2_B_passby.xlsx",
+    "start_time": "09:00:00",
+    "override_sim_start_time": false
+  },
+  "strategy": {
+    "passby_mode": "dynamic",
+    "restricted_approach_enabled": true,
+    "constrained_eta_enabled": true,
+    "passby_timeout_grace_enabled": false,
+    "passby_decision_max_extra_hold_s": 90,
+    "monte_carlo_enabled": false,
+    "monte_carlo_samples": 0,
+    "dispatcher_mode": "auto"
+  },
+  "disturbances": {
+    "tsr_events": [],
+    "dwell_extension_events": [
+      {
+        "event_id": "paper_timeout_front_dwell_L101_S1",
+        "mode": "relative_to_sim_start",
+        "start_offset_s": 390,
+        "end_offset_s": 510,
+        "station": "S1",
+        "extra_seconds": 240,
+        "reason": "make L101 slower at S1 so it becomes a yield candidate at S2"
+      },
+      {
+        "event_id": "paper_timeout_rear_dwell_E201_S1",
+        "mode": "relative_to_sim_start",
+        "start_offset_s": 700,
+        "end_offset_s": 820,
+        "station": "S1",
+        "extra_seconds": 150,
+        "reason": "delay the passing rear train close to the passby release timeout boundary"
+      },
+      {
+        "event_id": "paper_timeout_rear_dwell_E202_S1",
+        "mode": "relative_to_sim_start",
+        "start_offset_s": 1420,
+        "end_offset_s": 1460,
+        "station": "S1",
+        "extra_seconds": 130,
+        "reason": "delay the actually selected L102/E202 rear train close to the release timeout boundary"
+      }
+    ],
+    "train_speed_restriction_events": [],
+    "abnormal_dwell_events": []
+  },
+  "prediction": {"enabled": false, "checkpoint_mode": "interval", "checkpoint_interval_s": 300, "delay_threshold_s": 300},
+  "simulation": {"time_scale": 120, "dt_real_s": 0.1, "max_steps": 200000},
+  "output": {"output_dir": "experiments/outputs/E6_paper_timeout_grace_off", "export_logs": true, "export_figures": false, "export_metrics": true},
+  "tags": ["paper", "timeout_grace", "mechanism_validation", "off", "formal_timetable"]
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": "RECS-v1",
+  "experiment_id": "E10_medium_disturbance_8st",
+  "description": "Medium-scale 8-station TSR and dwell disturbance propagation run.",
+  "random_seed": 20260428,
+  "line": {
+    "profile": "regional",
+    "line_speed_limit_kmh": 120,
+    "stations": [
+      {
+        "id": "A",
+        "name": "A",
+        "km": 0.0,
+        "y_offset": 0.0,
+        "passing_tracks": 1,
+        "passby_mode": "none",
+        "station_role": "terminal"
+      },
+      {
+        "id": "S1",
+        "name": "S1",
+        "km": 5.0,
+        "y_offset": 0.0,
+        "passing_tracks": 1,
+        "passby_mode": "none",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "S2",
+        "name": "S2",
+        "km": 10.0,
+        "y_offset": 0.0,
+        "passing_tracks": 2,
+        "passby_mode": "overtake",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "S3",
+        "name": "S3",
+        "km": 15.0,
+        "y_offset": 0.0,
+        "passing_tracks": 1,
+        "passby_mode": "none",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "S4",
+        "name": "S4",
+        "km": 20.0,
+        "y_offset": 0.0,
+        "passing_tracks": 2,
+        "passby_mode": "overtake",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "S5",
+        "name": "S5",
+        "km": 25.0,
+        "y_offset": 0.0,
+        "passing_tracks": 2,
+        "passby_mode": "overtake",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "S6",
+        "name": "S6",
+        "km": 30.0,
+        "y_offset": 0.0,
+        "passing_tracks": 1,
+        "passby_mode": "none",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "B",
+        "name": "B",
+        "km": 35.0,
+        "y_offset": 0.0,
+        "passing_tracks": 1,
+        "passby_mode": "none",
+        "station_role": "terminal"
+      }
+    ]
+  },
+  "timetable": {
+    "file": "experiments/timetables/paper_tt_8station_disturbance.xlsx",
+    "start_time": "09:00:00",
+    "override_sim_start_time": false
+  },
+  "strategy": {
+    "passby_mode": "disabled",
+    "restricted_approach_enabled": true,
+    "constrained_eta_enabled": true,
+    "passby_timeout_grace_enabled": true,
+    "monte_carlo_enabled": false,
+    "monte_carlo_samples": 0,
+    "dispatcher_mode": "auto"
+  },
+  "disturbances": {
+    "tsr_events": [
+      {
+        "event_id": "medium_tsr_S2_S5",
+        "mode": "relative_to_sim_start",
+        "start_offset_s": 1800,
+        "end_offset_s": 7200,
+        "section_from_station": "S2",
+        "section_to_station": "S5",
+        "v_limit_kmh": 70,
+        "reason": "medium-scale TSR propagation scenario"
+      }
+    ],
+    "dwell_extension_events": [
+      {
+        "event_id": "medium_dwell_S3_wave_1",
+        "mode": "relative_to_sim_start",
+        "start_offset_s": 2100,
+        "end_offset_s": 2700,
+        "station": "S3",
+        "extra_seconds": 180,
+        "reason": "medium-scale dwell extension for disturbance propagation"
+      }
+    ],
+    "train_speed_restriction_events": [],
+    "abnormal_dwell_events": []
+  },
+  "prediction": {
+    "enabled": false,
+    "checkpoint_mode": "interval",
+    "checkpoint_interval_s": 300,
+    "delay_threshold_s": 300
+  },
+  "window_eval": {
+    "enabled": true,
+    "arrival_early_tolerance_s": 60,
+    "arrival_late_tolerance_s": 120,
+    "departure_early_tolerance_s": 30,
+    "departure_late_tolerance_s": 120,
+    "terminal_arrival_late_tolerance_s": 180
+  },
+  "simulation": {
+    "time_scale": 120,
+    "dt_real_s": 0.1,
+    "max_steps": 260000
+  },
+  "output": {
+    "output_dir": "experiments/outputs/E10_medium_disturbance_8st",
+    "export_logs": true,
+    "export_figures": false,
+    "export_metrics": true
+  },
+  "tags": [
+    "paper",
+    "medium_scale",
+    "headless"
+  ]
+}

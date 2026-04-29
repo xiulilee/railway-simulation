@@ -1,0 +1,12 @@
+{
+  "suite_id": "sensitivity_suite",
+  "description": "Public v1.0 scale sensitivity suite for 4/6/8/10-station headless experiments.",
+  "stop_on_failure": false,
+  "output_dir": "experiments/outputs/sensitivity_suite",
+  "experiments": [
+    {"config": "../configs/E12_scale_4st_12tr.json"},
+    {"config": "../configs/E12_scale_6st_24tr.json"},
+    {"config": "../configs/E12_scale_8st_36tr.json"},
+    {"config": "../configs/E12_scale_10st_48tr.json"}
+  ]
+}

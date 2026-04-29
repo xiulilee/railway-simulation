@@ -1,0 +1,13 @@
+{
+  "suite_id": "paper_passby_ablation_suite",
+  "description": "Formal paper ablation suite for dynamic passby mechanisms on the A-S1-S2-B passby timetable.",
+  "stop_on_failure": false,
+  "output_dir": "experiments/outputs/paper_passby_ablation_suite",
+  "experiments": [
+    {"config": "../configs/E4_paper_full_dynamic_passby.json"},
+    {"config": "../configs/E4_paper_no_passby.json"},
+    {"config": "../configs/E4_paper_no_restricted_approach.json"},
+    {"config": "../configs/E4_paper_no_constrained_eta.json"},
+    {"config": "../configs/E4_paper_no_timeout_grace.json"}
+  ]
+}

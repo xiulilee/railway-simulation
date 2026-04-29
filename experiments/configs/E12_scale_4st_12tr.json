@@ -1,0 +1,98 @@
+{
+  "schema_version": "RECS-v1",
+  "experiment_id": "E12_scale_4st_12tr",
+  "description": "Scale sensitivity baseline: 4 stations and 12 trains.",
+  "random_seed": 20260428,
+  "line": {
+    "profile": "regional",
+    "line_speed_limit_kmh": 120,
+    "stations": [
+      {
+        "id": "A",
+        "name": "A",
+        "km": 0.0,
+        "y_offset": 0.0,
+        "passing_tracks": 1,
+        "passby_mode": "none",
+        "station_role": "terminal"
+      },
+      {
+        "id": "S1",
+        "name": "S1",
+        "km": 5.0,
+        "y_offset": 0.0,
+        "passing_tracks": 2,
+        "passby_mode": "overtake",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "S2",
+        "name": "S2",
+        "km": 10.0,
+        "y_offset": 0.0,
+        "passing_tracks": 2,
+        "passby_mode": "overtake",
+        "station_role": "intermediate"
+      },
+      {
+        "id": "B",
+        "name": "B",
+        "km": 15.0,
+        "y_offset": 0.0,
+        "passing_tracks": 1,
+        "passby_mode": "none",
+        "station_role": "terminal"
+      }
+    ]
+  },
+  "timetable": {
+    "file": "experiments/timetables/paper_tt_scale_4st_12tr.xlsx",
+    "start_time": "09:00:00",
+    "override_sim_start_time": false
+  },
+  "strategy": {
+    "passby_mode": "disabled",
+    "restricted_approach_enabled": true,
+    "constrained_eta_enabled": true,
+    "passby_timeout_grace_enabled": true,
+    "monte_carlo_enabled": false,
+    "monte_carlo_samples": 0,
+    "dispatcher_mode": "auto"
+  },
+  "disturbances": {
+    "tsr_events": [],
+    "dwell_extension_events": [],
+    "train_speed_restriction_events": [],
+    "abnormal_dwell_events": []
+  },
+  "prediction": {
+    "enabled": false,
+    "checkpoint_mode": "interval",
+    "checkpoint_interval_s": 300,
+    "delay_threshold_s": 300
+  },
+  "window_eval": {
+    "enabled": true,
+    "arrival_early_tolerance_s": 60,
+    "arrival_late_tolerance_s": 120,
+    "departure_early_tolerance_s": 30,
+    "departure_late_tolerance_s": 120,
+    "terminal_arrival_late_tolerance_s": 180
+  },
+  "simulation": {
+    "time_scale": 120,
+    "dt_real_s": 0.1,
+    "max_steps": 260000
+  },
+  "output": {
+    "output_dir": "experiments/outputs/E12_scale_4st_12tr",
+    "export_logs": true,
+    "export_figures": false,
+    "export_metrics": true
+  },
+  "tags": [
+    "paper",
+    "medium_scale",
+    "headless"
+  ]
+}

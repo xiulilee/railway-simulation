@@ -1,0 +1,13 @@
+{
+  "suite_id": "paper_mechanism_validation_suite",
+  "description": "Formal paper mechanism validation suite for restricted approach, timeout grace, and deterministic prediction smoke evaluation.",
+  "stop_on_failure": false,
+  "output_dir": "experiments/outputs/paper_mechanism_validation_suite",
+  "experiments": [
+    {"config": "../configs/E5_paper_restricted_approach_on.json"},
+    {"config": "../configs/E5_paper_restricted_approach_off.json"},
+    {"config": "../configs/E6_paper_timeout_grace_on.json"},
+    {"config": "../configs/E6_paper_timeout_grace_off.json"},
+    {"config": "../configs/E7_paper_prediction_eval_smoke.json"}
+  ]
+}

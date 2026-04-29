@@ -1,0 +1,12 @@
+{
+  "suite_id": "paper_smoke_suite",
+  "description": "Formal paper timetable smoke suite for baseline, TSR, dwell and dynamic passby.",
+  "stop_on_failure": false,
+  "output_dir": "experiments/outputs/paper_smoke_suite",
+  "experiments": [
+    {"config": "../configs/E0_paper_baseline.json"},
+    {"config": "../configs/E1_paper_tsr_medium.json"},
+    {"config": "../configs/E2_paper_dwell_medium.json"},
+    {"config": "../configs/E3_paper_passby_dynamic.json"}
+  ]
+}

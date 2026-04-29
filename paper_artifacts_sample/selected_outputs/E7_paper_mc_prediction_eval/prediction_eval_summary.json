@@ -1,0 +1,26 @@
+{
+  "prediction_enabled": true,
+  "monte_carlo_enabled": true,
+  "prediction_method": "quantile_eta_sampling",
+  "uncertainty_model": "lightweight_configured_disturbance_eta_noise",
+  "random_seed": 20260428,
+  "whether_full_rollout": false,
+  "mc_sample_count": 50,
+  "quantile_source": "lightweight_mc_eta_sampling",
+  "sampling_assumption": "ETA samples are drawn around deterministic forecast ETA with zero-mean noise and a late-tail term; uncertainty scale is derived from configured dwell_extension_events/tsr_events and forecast horizon.",
+  "prediction_record_count": 23,
+  "prediction_count": 23,
+  "prediction_quantile_count": 23,
+  "eta_mae_s": 26.782608695652176,
+  "eta_rmse_s": 32.95319473857217,
+  "p50_mae_s": 26.599049525922254,
+  "p90_mae_s": 46.63580207215842,
+  "p90_coverage": 0.9565217391304348,
+  "eta_window_hit_rate": 0.6521739130434783,
+  "p50_window_hit_rate": 0.6521739130434783,
+  "p90_window_hit_rate": 0.6521739130434783,
+  "risk_hit_rate": 1.0,
+  "warnings": [
+    "MC sampling assumption: ETA samples are drawn around deterministic forecast ETA with zero-mean noise and a late-tail term; uncertainty scale is derived from configured dwell_extension_events/tsr_events and forecast horizon."
+  ]
+}

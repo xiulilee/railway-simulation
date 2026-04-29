@@ -1,0 +1,41 @@
+{
+  "schema_version": "RECS-v1",
+  "experiment_id": "E8_paper_mc_samples_100",
+  "description": "Paper E8 Monte Carlo sample sensitivity run with 100 samples.",
+  "random_seed": 20260428,
+  "line": {"profile": "regional", "station_layout": "four_station_three_section", "line_speed_limit_kmh": 120},
+  "timetable": {
+    "file": "experiments/timetables/paper_tt_A_S1_S2_B_passby.xlsx",
+    "start_time": "09:00:00",
+    "override_sim_start_time": false
+  },
+  "strategy": {
+    "passby_mode": "disabled",
+    "restricted_approach_enabled": true,
+    "constrained_eta_enabled": true,
+    "passby_timeout_grace_enabled": true,
+    "monte_carlo_enabled": true,
+    "monte_carlo_samples": 100,
+    "dispatcher_mode": "auto"
+  },
+  "disturbances": {
+    "tsr_events": [],
+    "dwell_extension_events": [
+      {
+        "event_id": "paper_prediction_dwell_L101_S1",
+        "mode": "relative_to_sim_start",
+        "start_offset_s": 390,
+        "end_offset_s": 510,
+        "station": "S1",
+        "extra_seconds": 180,
+        "reason": "prediction MC sample-sensitivity disturbance"
+      }
+    ],
+    "train_speed_restriction_events": [],
+    "abnormal_dwell_events": []
+  },
+  "prediction": {"enabled": true, "checkpoint_mode": "interval", "checkpoint_interval_s": 300, "delay_threshold_s": 300},
+  "simulation": {"time_scale": 120, "dt_real_s": 0.1, "max_steps": 200000},
+  "output": {"output_dir": "experiments/outputs/E8_paper_mc_samples_100", "export_logs": true, "export_figures": false, "export_metrics": true},
+  "tags": ["paper", "prediction", "mc_sensitivity", "samples_100", "formal_timetable"]
+}

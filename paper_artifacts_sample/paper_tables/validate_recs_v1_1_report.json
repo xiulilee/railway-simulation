@@ -1,0 +1,197 @@
+{
+  "overall_status": "PASS",
+  "fail_count": 0,
+  "warn_count": 0,
+  "check_count": 31,
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows",
+  "outputs": "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs",
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "suite_failures_empty",
+      "experiment_id": "paper_mechanism_validation_suite",
+      "detail": "failures=[]"
+    },
+    {
+      "status": "PASS",
+      "check": "suite_failures_empty",
+      "experiment_id": "paper_medium_scale_suite",
+      "detail": "failures=[]"
+    },
+    {
+      "status": "PASS",
+      "check": "suite_failures_empty",
+      "experiment_id": "paper_passby_ablation_suite",
+      "detail": "failures=[]"
+    },
+    {
+      "status": "PASS",
+      "check": "suite_failures_empty",
+      "experiment_id": "paper_timeout_grace_boundary_suite",
+      "detail": "failures=[]"
+    },
+    {
+      "status": "PASS",
+      "check": "suite_failures_empty",
+      "experiment_id": "paper_prediction_suite",
+      "detail": "failures=[]"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:actual_window_hit_rate",
+      "experiment_id": "E0_paper_baseline",
+      "detail": "actual_window_hit_rate=1.0"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:terminal_actual_window_hit_rate",
+      "experiment_id": "E0_paper_baseline",
+      "detail": "terminal_actual_window_hit_rate=1.0"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:station_event_window_hit_rate",
+      "experiment_id": "E0_paper_baseline",
+      "detail": "station_event_window_hit_rate=1.0"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:actual_window_hit_rate",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "actual_window_hit_rate=0.75"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:terminal_actual_window_hit_rate",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "terminal_actual_window_hit_rate=0.5"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:station_event_window_hit_rate",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "station_event_window_hit_rate=0.75"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:actual_window_hit_rate",
+      "experiment_id": "E11_medium_passby_8st",
+      "detail": "actual_window_hit_rate=0.8238095238095238"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:terminal_actual_window_hit_rate",
+      "experiment_id": "E11_medium_passby_8st",
+      "detail": "terminal_actual_window_hit_rate=0.7333333333333333"
+    },
+    {
+      "status": "PASS",
+      "check": "metric_not_null:station_event_window_hit_rate",
+      "experiment_id": "E11_medium_passby_8st",
+      "detail": "station_event_window_hit_rate=0.8238095238095238"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_metric_not_null:eta_window_hit_rate",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "eta_window_hit_rate=0.6521739130434783"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_metric_not_null:p50_window_hit_rate",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "p50_window_hit_rate=0.6521739130434783"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_metric_not_null:p90_window_hit_rate",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "p90_window_hit_rate=0.6521739130434783"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_metric_not_null:p50_mae_s",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "p50_mae_s=26.59904952173913"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_metric_not_null:p90_coverage",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "p90_coverage=0.9565217391304348"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_summary_field:prediction_method",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "prediction_method=quantile_eta_sampling"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_summary_field:mc_sample_count",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "mc_sample_count=50"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_summary_field:uncertainty_model",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "uncertainty_model=lightweight_configured_disturbance_eta_noise"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_summary_field:random_seed",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "random_seed=20260428"
+    },
+    {
+      "status": "PASS",
+      "check": "prediction_summary_field:whether_full_rollout",
+      "experiment_id": "E7_paper_mc_prediction_eval",
+      "detail": "whether_full_rollout=False"
+    },
+    {
+      "status": "PASS",
+      "check": "no_constrained_eta_decides",
+      "experiment_id": "E11_medium_no_constrained_eta_8st",
+      "detail": "passby_decision_count=6"
+    },
+    {
+      "status": "PASS",
+      "check": "no_constrained_eta_not_no_passby",
+      "experiment_id": "E11_medium_no_constrained_eta_8st",
+      "detail": "core outputs differ from no_passby"
+    },
+    {
+      "status": "PASS",
+      "check": "timeout_grace_boundary_diff",
+      "experiment_id": "E7_timeout_grace_boundary",
+      "detail": "{\"passby_timeout_cancel_count\": [0, 3], \"passby_grace_hold_count\": [3, 0], \"passby_release_protected_count\": [3, 0], \"executed_passby_count\": [9, 6]}"
+    },
+    {
+      "status": "PASS",
+      "check": "paper_table_exists",
+      "experiment_id": "table_medium_scale_results.csv",
+      "detail": "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_medium_scale_results.csv"
+    },
+    {
+      "status": "PASS",
+      "check": "paper_table_exists",
+      "experiment_id": "table_scale_sensitivity.csv",
+      "detail": "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_scale_sensitivity.csv"
+    },
+    {
+      "status": "PASS",
+      "check": "paper_table_exists",
+      "experiment_id": "table_timeout_grace_boundary.csv",
+      "detail": "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_timeout_grace_boundary.csv"
+    },
+    {
+      "status": "PASS",
+      "check": "paper_figures_dir_exists",
+      "experiment_id": "",
+      "detail": "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_figures"
+    }
+  ]
+}

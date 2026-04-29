@@ -1,0 +1,41 @@
+{
+  "suite_id": "paper_medium_scale_suite",
+  "description": "Medium-scale and scale sensitivity headless experiment suite.",
+  "stop_on_failure": false,
+  "output_dir": "experiments/outputs/paper_medium_scale_suite",
+  "experiments": [
+    {
+      "config": "../configs/E9_medium_baseline_8st.json"
+    },
+    {
+      "config": "../configs/E10_medium_disturbance_8st.json"
+    },
+    {
+      "config": "../configs/E11_medium_full_model_8st.json"
+    },
+    {
+      "config": "../configs/E11_medium_passby_8st.json"
+    },
+    {
+      "config": "../configs/E11_medium_no_passby_8st.json"
+    },
+    {
+      "config": "../configs/E11_medium_no_constrained_eta_8st.json"
+    },
+    {
+      "config": "../configs/E11_medium_no_restricted_approach_8st.json"
+    },
+    {
+      "config": "../configs/E12_scale_4st_12tr.json"
+    },
+    {
+      "config": "../configs/E12_scale_6st_24tr.json"
+    },
+    {
+      "config": "../configs/E12_scale_8st_36tr.json"
+    },
+    {
+      "config": "../configs/E12_scale_10st_48tr.json"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "suite_id": "paper_prediction_suite",
+  "description": "Paper prediction evaluation suite for deterministic ETA, Monte Carlo quantiles, and MC sample sensitivity.",
+  "stop_on_failure": false,
+  "output_dir": "experiments/outputs/paper_prediction_suite",
+  "experiments": [
+    {"config": "../configs/E7_paper_prediction_eval_smoke.json"},
+    {"config": "../configs/E7_paper_mc_prediction_eval.json"},
+    {"config": "../configs/E8_paper_mc_samples_20.json"},
+    {"config": "../configs/E8_paper_mc_samples_50.json"},
+    {"config": "../configs/E8_paper_mc_samples_100.json"},
+    {"config": "../configs/E8_paper_mc_samples_200.json"}
+  ]
+}

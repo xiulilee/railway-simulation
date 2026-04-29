@@ -1,0 +1,5 @@
+train_id,station_name,scheduled_arrival,scheduled_departure,direction,service_type
+T001,A,,09:00:00,down,regional
+T001,S1,09:05:00,09:06:00,down,regional
+T001,S2,09:11:00,09:12:00,down,regional
+T001,B,09:18:00,,down,regional

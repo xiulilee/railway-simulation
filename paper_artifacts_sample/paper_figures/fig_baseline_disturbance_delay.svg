@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="680" viewBox="0 0 1160 680">
+<rect width="100%" height="100%" fill="white"/>
+<text x="92.0" y="44.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" text-anchor="start" fill="#333333">Baseline and Disturbance Delay</text>
+<line x1="92" y1="540.0" x2="1066" y2="540.0" stroke="#e4e4e4"/>
+<text x="60.0" y="545.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">0</text>
+<line x1="92" y1="429.0" x2="1066" y2="429.0" stroke="#e4e4e4"/>
+<text x="60.0" y="434.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">17.70</text>
+<line x1="92" y1="318.0" x2="1066" y2="318.0" stroke="#e4e4e4"/>
+<text x="60.0" y="323.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">35.40</text>
+<line x1="92" y1="207.0" x2="1066" y2="207.0" stroke="#e4e4e4"/>
+<text x="60.0" y="212.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">53.10</text>
+<line x1="92" y1="96.0" x2="1066" y2="96.0" stroke="#e4e4e4"/>
+<text x="60.0" y="101.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">70.80</text>
+<line x1="92" y1="540" x2="1066" y2="540" stroke="#555" stroke-width="2"/>
+<line x1="92" y1="96" x2="92" y2="540" stroke="#555" stroke-width="2"/>
+<text x="254.3" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">E0</text>
+<rect x="199.3" y="540.0" width="52.0" height="0.0" fill="#4C78A8"/>
+<rect x="257.3" y="540.0" width="52.0" height="0.0" fill="#F58518"/>
+<text x="579.0" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">E1 TSR</text>
+<rect x="524.0" y="163.0" width="52.0" height="377.0" fill="#4C78A8"/>
+<rect x="582.0" y="351.0" width="52.0" height="189.0" fill="#F58518"/>
+<text x="903.7" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">E2 Dwell</text>
+<rect x="848.7" y="540.0" width="52.0" height="0.0" fill="#4C78A8"/>
+<rect x="906.7" y="540.0" width="52.0" height="0.0" fill="#F58518"/>
+<rect x="92" y="64" width="18" height="12" fill="#4C78A8"/>
+<text x="116.0" y="75.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#333333">Total arrival delay (s)</text>
+<rect x="318" y="64" width="18" height="12" fill="#F58518"/>
+<text x="342.0" y="75.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#333333">Max arrival delay (s)</text>
+<text x="92.0" y="644.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" text-anchor="start" fill="#333333">Seconds</text>
+</svg>

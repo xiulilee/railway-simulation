@@ -1,0 +1,14 @@
+{
+  "suite_id": "paper_timeout_grace_boundary_suite",
+  "description": "Dedicated timeout grace boundary on/off validation suite.",
+  "stop_on_failure": false,
+  "output_dir": "experiments/outputs/paper_timeout_grace_boundary_suite",
+  "experiments": [
+    {
+      "config": "../configs/E7_timeout_grace_boundary_on.json"
+    },
+    {
+      "config": "../configs/E7_timeout_grace_boundary_off.json"
+    }
+  ]
+}

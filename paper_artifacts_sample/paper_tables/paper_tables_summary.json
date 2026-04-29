@@ -1,0 +1,14 @@
+{
+  "output_dir": "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables",
+  "tables": [
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_baseline_disturbance.csv",
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_passby_ablation.csv",
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_restricted_approach.csv",
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_prediction_eval.csv",
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_mc_sensitivity.csv",
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_medium_scale_results.csv",
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_scale_sensitivity.csv",
+    "<workspace>\\railway-timetable-execution-sim_v1.0\\experiments\\outputs\\paper_tables\\table_timeout_grace_boundary.csv"
+  ],
+  "missing_metrics": []
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "RECS-v1",
+  "experiment_id": "E1_paper_tsr_medium",
+  "description": "Paper medium TSR run using custom RECS-v1 time-space event.",
+  "random_seed": 20260428,
+  "line": {"profile": "regional", "station_layout": "four_station_three_section", "line_speed_limit_kmh": 120},
+  "timetable": {
+    "file": "experiments/timetables/paper_tt_A_S1_S2_B_base.xlsx",
+    "start_time": "09:00:00",
+    "override_sim_start_time": false
+  },
+  "strategy": {
+    "passby_mode": "disabled",
+    "restricted_approach_enabled": false,
+    "constrained_eta_enabled": false,
+    "passby_timeout_grace_enabled": false,
+    "monte_carlo_enabled": false,
+    "monte_carlo_samples": 0,
+    "dispatcher_mode": "auto"
+  },
+  "disturbances": {
+    "tsr_events": [
+      {
+        "event_id": "paper_tsr_s1_s2_medium",
+        "mode": "relative_to_sim_start",
+        "start_offset_s": 600,
+        "end_offset_s": 2400,
+        "section_from_station": "S1",
+        "section_to_station": "S2",
+        "from_ratio": 0.2,
+        "to_ratio": 0.8,
+        "v_limit_kmh": 60,
+        "reason": "paper medium TSR in S1-S2"
+      }
+    ],
+    "dwell_extension_events": [],
+    "train_speed_restriction_events": [],
+    "abnormal_dwell_events": []
+  },
+  "prediction": {"enabled": false, "checkpoint_mode": "interval", "checkpoint_interval_s": 300, "delay_threshold_s": 300},
+  "simulation": {"time_scale": 120, "dt_real_s": 0.1, "max_steps": 200000},
+  "output": {"output_dir": "experiments/outputs/E1_paper_tsr_medium", "export_logs": true, "export_figures": false, "export_metrics": true},
+  "tags": ["paper", "tsr", "medium", "formal_timetable"]
+}

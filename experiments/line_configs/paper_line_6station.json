@@ -1,0 +1,60 @@
+{
+  "schema_version": "RECS-line-v1",
+  "line_speed_limit_kmh": 120,
+  "stations": [
+    {
+      "id": "A",
+      "name": "A",
+      "km": 0.0,
+      "y_offset": 0.0,
+      "passing_tracks": 1,
+      "passby_mode": "none",
+      "station_role": "terminal"
+    },
+    {
+      "id": "S1",
+      "name": "S1",
+      "km": 5.0,
+      "y_offset": 0.0,
+      "passing_tracks": 1,
+      "passby_mode": "none",
+      "station_role": "intermediate"
+    },
+    {
+      "id": "S2",
+      "name": "S2",
+      "km": 10.0,
+      "y_offset": 0.0,
+      "passing_tracks": 2,
+      "passby_mode": "overtake",
+      "station_role": "intermediate"
+    },
+    {
+      "id": "S3",
+      "name": "S3",
+      "km": 15.0,
+      "y_offset": 0.0,
+      "passing_tracks": 2,
+      "passby_mode": "overtake",
+      "station_role": "intermediate"
+    },
+    {
+      "id": "S4",
+      "name": "S4",
+      "km": 20.0,
+      "y_offset": 0.0,
+      "passing_tracks": 1,
+      "passby_mode": "none",
+      "station_role": "intermediate"
+    },
+    {
+      "id": "B",
+      "name": "B",
+      "km": 25.0,
+      "y_offset": 0.0,
+      "passing_tracks": 1,
+      "passby_mode": "none",
+      "station_role": "terminal"
+    }
+  ]
+}

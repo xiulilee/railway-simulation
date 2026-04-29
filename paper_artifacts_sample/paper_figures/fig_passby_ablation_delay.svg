@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="680" viewBox="0 0 1160 680">
+<rect width="100%" height="100%" fill="white"/>
+<text x="92.0" y="44.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" text-anchor="start" fill="#333333">Passby Ablation Delay</text>
+<line x1="92" y1="540.0" x2="1066" y2="540.0" stroke="#e4e4e4"/>
+<text x="60.0" y="545.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">0</text>
+<text x="1076.0" y="545.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">0</text>
+<line x1="92" y1="429.0" x2="1066" y2="429.0" stroke="#e4e4e4"/>
+<text x="60.0" y="434.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">497.37</text>
+<text x="1076.0" y="434.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">0.89</text>
+<line x1="92" y1="318.0" x2="1066" y2="318.0" stroke="#e4e4e4"/>
+<text x="60.0" y="323.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">994.74</text>
+<text x="1076.0" y="323.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">1.77</text>
+<line x1="92" y1="207.0" x2="1066" y2="207.0" stroke="#e4e4e4"/>
+<text x="60.0" y="212.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">1492.11</text>
+<text x="1076.0" y="212.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">2.66</text>
+<line x1="92" y1="96.0" x2="1066" y2="96.0" stroke="#e4e4e4"/>
+<text x="60.0" y="101.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" fill="#555555">1989.48</text>
+<text x="1076.0" y="101.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#555555">3.54</text>
+<line x1="92" y1="540" x2="1066" y2="540" stroke="#555" stroke-width="2"/>
+<line x1="92" y1="96" x2="92" y2="540" stroke="#555" stroke-width="2"/>
+<line x1="1066" y1="96" x2="1066" y2="540" stroke="#777"/>
+<text x="213.8" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">Full</text>
+<rect x="187.8" y="442.0" width="52.0" height="98.0" fill="#4C78A8"/>
+<text x="457.2" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">No passby</text>
+<rect x="431.2" y="163.0" width="52.0" height="377.0" fill="#4C78A8"/>
+<text x="700.8" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">No RA</text>
+<rect x="674.8" y="479.0" width="52.0" height="61.0" fill="#4C78A8"/>
+<text x="944.2" y="570.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" fill="#333333">No grace</text>
+<rect x="918.2" y="442.0" width="52.0" height="98.0" fill="#4C78A8"/>
+<polyline points="213,163 457,540 700,163 944,163" fill="none" stroke="#54A24B" stroke-width="4"/>
+<circle cx="213" cy="163" r="6" fill="#54A24B" stroke="white" stroke-width="2"/>
+<circle cx="457" cy="540" r="6" fill="#54A24B" stroke="white" stroke-width="2"/>
+<circle cx="700" cy="163" r="6" fill="#54A24B" stroke="white" stroke-width="2"/>
+<circle cx="944" cy="163" r="6" fill="#54A24B" stroke="white" stroke-width="2"/>
+<rect x="92" y="64" width="18" height="12" fill="#4C78A8"/>
+<text x="116.0" y="75.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#333333">Total arrival delay (s)</text>
+<rect x="318" y="64" width="18" height="12" fill="#54A24B"/>
+<text x="342.0" y="75.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" fill="#333333">Executed passby count</text>
+<text x="92.0" y="644.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" text-anchor="start" fill="#333333">Total arrival delay (s)</text>
+<text x="946.0" y="644.0" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" text-anchor="start" fill="#333333">Executed passby count</text>
+</svg>
